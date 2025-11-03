@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operators demo</title>
+</head>
+<body>
+  <h1>Operators Demo</h1>
+  <pre id="demo"></pre>
+
+  <script>
+    let x = 10;
+    let y = 20;
+
+    let result = `
+x = ${x}, y = ${y}
+
+Addition       : ${x + y}
+Subtraction    : ${x - y}
+Multiplication : ${x * y}
+Division       : ${x / y}
+Modulus        : ${x % y}
+Exponentiation : ${x ** 2}   (x squared)
+Increment (x++) : ${x++} then x becomes ${x}
+Decrement (y--) : ${y--} then y becomes ${y}
+`;
+
+    document.getElementById("demo").innerText = result;
+  </script>
+</body>
+</html>

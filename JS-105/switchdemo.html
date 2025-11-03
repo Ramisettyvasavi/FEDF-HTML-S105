@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switch statement demo</title>
+</head>
+<body>
+    <h1>Switch statement demo in js</h1>
+    <p id="demo"></p>
+    <script>
+        let day=parseInt(prompt("Enter day number:"));
+        switch(day)
+        {
+              case 0 :
+                document.getElementById("demo").innerText = "Sunday"+"<br/>";
+                break;
+              case 1 :
+                document.getElementById("demo").innerText = "Monday"+"<br/>";
+                break;
+              case 2 :
+                document.getElementById("demo").innerText = "Tuesday"+"<br/>";
+                break;
+              case 3 :
+                document.getElementById("demo").innerText = "Wednesday"+"<br/>";
+                break;
+              case 4 :
+                document.getElementById("demo").innerText = "Thursday"+"<br/>";
+                break;
+              case 5 :
+                document.getElementById("demo").innerText = "Friday"+"<br/>";
+                break;
+              case 6 :
+                document.getElementById("demo").innerText = "Saturday"+"<br/>";
+                break;
+              default :
+                document.getElementById("demo").innerText = "Invalid day";
+                break;
+        }
+    </script>
+</body>
+</html>
